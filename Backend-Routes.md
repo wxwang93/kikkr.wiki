@@ -27,5 +27,5 @@
 
 # comments
 * **POST /api/photos/:photo_id/comments** - comment a photo
-* **PATCH /api/photos/:photo_id/comments** - edits a comment
-* **DELETE /api/photos/:photo_id/comments** - deletes a comment
+* **PATCH /api/comments/:comment_id** - edits a comment
+* **DELETE /api/comments/:comment_id** - deletes a comment
