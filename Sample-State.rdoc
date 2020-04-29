@@ -6,18 +6,21 @@
         title: "sun",
         desc: "bright light",
         userID: 11,
+        img_url: "sample.org"
       },
       2: {
         id: 2,
         title: "moon",
         desc: "wax and wane",
         authorId: 25,
+        img_url: "sample.org"
       },
       3: {
         id: 3,
         title: "star",
         desc: "shining so far",
         userID: 11,
+        img_url: "sample.org"
       }
     },
     users: {
@@ -38,28 +41,37 @@
       10: {
         userId: 11,
         photoId: 1,
+        body: "Nice."
       },
       11: {
         userId: 25,
         photoId: 1,
+        body: "Nice."
       },
       12: {
         userId: 25,
         photoId: 3,
+        body: "Nice."
       },
     },
     albums: {
       2: {
         userId: 11,
         photos: [4, 5, 20]
+        title: "Nature",
+        description: "is killer"
       },
       4: {
         userId: 25,
         photos: [66, 64, 20],
+        title: "Safeway",
+        description: "is filler"
       },
       6: {
         userId: 25,
         photos: [23, 8],
+        title: "Ben",
+        description: "is stiller"
       },
     }
   },
@@ -68,6 +80,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
+    photo: ["Title needed"],
+    album: ["Title needed"]
   },
   session: { currentUserId: 25 }
  }
