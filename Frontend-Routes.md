@@ -21,9 +21,13 @@ The following routes defined in App will render main components:
   * ProfileComponent
   * PhotoIndex (Photostream)
     * PhotoIndexItem(only ones with corresponding userId)
-* /users/:userId/albums
+* /users/albums/
   * AlbumIndex (Albums)
     * AlbumIndexItem(only ones with corresponding userId)
+* /albums/:albumId/edit
+  * AlbumForm
+* /albums/:albumId
+  * AlbumShow
 * /photos/new
   * PhotoForm
 * /photos/:photoId
