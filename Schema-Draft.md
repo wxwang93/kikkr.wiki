@@ -7,6 +7,8 @@
 | email    | string     | not null, indexed, unique | 
 | pw_digest| string     | not null                  | 
 | sess_tok | string     | not null, indexed, unique | 
+| first_n  | string     | not null                  | 
+| second_n | string     | not null                  | 
 | created@ | datetime   | not null                  | 
 | updated@ | datetime   | not null                  | 
 
@@ -17,12 +19,10 @@
 
 | col      |  data_type | detail                    |
 |----------|------------|---------------------------|
-| title    | string     | detail                    |
+| title    | string     | not null                  |
 | id       | integer    | not null, primary key     | 
-| img_url  | string     | not null                  | 
-| album_id | integer    | indexed, f-key            | 
 | user_id  | integer    | not null, indexed, f-key  | 
-| desc.    | string     |                           | 
+| desc.    | text       |                           | 
 | created@ | datetime   | not null                  | 
 | updated@ | datetime   | not null                  | 
 
@@ -33,8 +33,9 @@
 | col      |  data_type | detail                    |
 |----------|------------|---------------------------|
 | id       | integer    | not null, primary key     | 
+| title    | string     | not null                  |
 | user_id  | integer    | not null, indexed, f-key  | 
-| descript | string     |                           | 
+| descript | text       |                           | 
 | created@ | datetime   | not null                  | 
 | updated@ | datetime   | not null                  | 
 
@@ -47,7 +48,7 @@
 | id       | integer    | not null, primary key     | 
 | user_id  | integer    | not null, indexed, f-key  | 
 | photo_id | integer    | not null, indexed, f-key  | 
-| body     | string     | not null                  |
+| body     | text       | not null                  |
 | created@ | datetime   | not null                  | 
 | updated@ | datetime   | not null                  | 
 
