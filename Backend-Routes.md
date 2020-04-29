@@ -16,7 +16,7 @@
 * **GET /api/photos/:id** - returns photo
 * **POST /api/photos** - creates photo
 * **PATCH /api/photos/:id** - edits a photo
-* **DELETE /api/chirps/:id** - removes a photo
+* **DELETE /api/photos/:id** - removes a photo
 
 # albums
 * **GET /api/albums** - returns relevant albums (filtered by data/params)
