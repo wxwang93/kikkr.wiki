@@ -1,8 +1,8 @@
-Welcome to the kickr wiki!
+Welcome to the kikkr wiki!
 
-# Kickr Proposal
+# Kikkr Proposal
 
-[Kickr Heroku](https://kikkr.herokuapp.com/)
+[Kikkr Heroku](https://kikkr.herokuapp.com/)
 
 + [MVP list](mvp-list)
 + [Schema draft](schema-draft)
