@@ -2,7 +2,7 @@ Welcome to the kickr wiki!
 
 # Kickr Proposal
 
-[Kickr Heroku]() -in construction
+[Kickr Heroku](https://kikkr.herokuapp.com/)
 
 + [MVP list](mvp-list)
 + [Schema draft](schema-draft)
