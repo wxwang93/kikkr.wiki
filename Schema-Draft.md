@@ -8,7 +8,7 @@
 | pw_digest| string     | not null                  | 
 | sess_tok | string     | not null, indexed, unique | 
 | first_n  | string     | not null                  | 
-| second_n | string     | not null                  | 
+| last_n   | string     | not null                  | 
 | created@ | datetime   | not null                  | 
 | updated@ | datetime   | not null                  | 
 
