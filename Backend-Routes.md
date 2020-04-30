@@ -26,6 +26,6 @@
 * **DELETE /api/albums/:id** - removes an album
 
 # comments
-* **POST /api/photos/:photo_id/comments** - comment a photo
-* **PATCH /api/comments/:comment_id** - edits a comment
-* **DELETE /api/comments/:comment_id** - deletes a comment
+* **POST /api/comments** - comment a photo
+* **PATCH /api/comments/:id** - edits a comment
+* **DELETE /api/comments/:id** - deletes a comment
