@@ -4,7 +4,6 @@
 |----------|------------|---------------------------|
 | id       | integer    | not null, primary key     | 
 | username | string     | not null, indexed, unique | 
-| email    | string     | not null, indexed, unique | 
 | pw_digest| string     | not null                  | 
 | sess_tok | string     | not null, indexed, unique | 
 | first_n  | string     | not null                  | 
