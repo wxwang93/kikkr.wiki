@@ -28,13 +28,17 @@
         id: 11,
         username: "Dr.Cheese",
         photos: [1, 3],
-        albums: [43, 35]        
+        albums: [43, 35],
+        first_name: "Dr",
+        last_name: "Cheese"     
       },
       25: {
         id: 25,
         username: "LemmenyWinks",
         photos: [2],
-        albums: [54, 31]
+        albums: [54, 31],
+        first_name: "Lemmeny",
+        last_name: "Winks" 
       }
     },
     comments: {
